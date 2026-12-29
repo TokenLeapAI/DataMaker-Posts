@@ -1,0 +1,4 @@
+.DS_Store
+
+# Cursor local rules / IDE
+.cursor/
