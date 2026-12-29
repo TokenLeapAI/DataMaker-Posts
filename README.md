@@ -11,3 +11,4 @@ Writings about data curation and synthetic data generation.
 - [CMU: Drawing every span by hand is too expensive](posts/2026-12-29-drawing-every-span/post.md) — 2026-12-29
 - [NVIDIA: Math web pages are full of useful proofs and useless chrome](posts/2026-12-29-math-pages-proofs-and-chrome/post.md) — 2026-12-29
 - [Virginia: A math word problem is not classroom data until it matches the standard](posts/2026-12-29-math-problem-matches-the-standard/post.md) — 2026-12-29
+- [Apple and Stanford: Neighbor pages can seed a new document](posts/2026-12-29-neighbor-pages-new-document/post.md) — 2026-12-29
