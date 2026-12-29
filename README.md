@@ -14,3 +14,4 @@ Writings about data curation and synthetic data generation.
 - [Apple and Stanford: Neighbor pages can seed a new document](posts/2026-12-29-neighbor-pages-new-document/post.md) — 2026-12-29
 - [Salesforce: A pretraining page is not RL data until the answer can be checked](posts/2026-12-29-pretraining-page-is-not-rl-data/post.md) — 2026-12-29
 - [Amazon: A database schema is not Text-to-Cypher training data](posts/2026-12-29-schema-is-not-cypher-data/post.md) — 2026-12-29
+- [Northwestern: A scientific paper is not a policy brief](posts/2026-12-29-scientific-paper-is-not-a-policy-brief/post.md) — 2026-12-29
