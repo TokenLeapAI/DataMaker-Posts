@@ -13,3 +13,4 @@ Writings about data curation and synthetic data generation.
 - [Virginia: A math word problem is not classroom data until it matches the standard](posts/2026-12-29-math-problem-matches-the-standard/post.md) — 2026-12-29
 - [Apple and Stanford: Neighbor pages can seed a new document](posts/2026-12-29-neighbor-pages-new-document/post.md) — 2026-12-29
 - [Salesforce: A pretraining page is not RL data until the answer can be checked](posts/2026-12-29-pretraining-page-is-not-rl-data/post.md) — 2026-12-29
+- [Amazon: A database schema is not Text-to-Cypher training data](posts/2026-12-29-schema-is-not-cypher-data/post.md) — 2026-12-29
