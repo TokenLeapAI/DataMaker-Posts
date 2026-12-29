@@ -7,3 +7,4 @@ Writings about data curation and synthetic data generation.
 - [You Already Have the Documents. Here's How to Turn Them into Training Data](posts/2026-12-29-you-already-have-the-documents/post.md) — 2026-12-29
 - [Google DeepMind: You cannot train on the whole crawl](posts/2026-12-29-cannot-train-on-the-whole-crawl/post.md) — 2026-12-29
 - [IBM: A crawl is not pretraining text until the quality rules agree](posts/2026-12-29-crawl-quality-rules/post.md) — 2026-12-29
+- [Stanford: Your domain corpus is too small to train on as-is](posts/2026-12-29-domain-corpus-too-small/post.md) — 2026-12-29
