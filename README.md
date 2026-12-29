@@ -15,3 +15,4 @@ Writings about data curation and synthetic data generation.
 - [Salesforce: A pretraining page is not RL data until the answer can be checked](posts/2026-12-29-pretraining-page-is-not-rl-data/post.md) — 2026-12-29
 - [Amazon: A database schema is not Text-to-Cypher training data](posts/2026-12-29-schema-is-not-cypher-data/post.md) — 2026-12-29
 - [Northwestern: A scientific paper is not a policy brief](posts/2026-12-29-scientific-paper-is-not-a-policy-brief/post.md) — 2026-12-29
+- [Meta: A wiki page is not learned just because the model can retrieve it](posts/2026-12-29-wiki-page-not-learned/post.md) — 2026-12-29
