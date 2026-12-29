@@ -10,3 +10,4 @@ Writings about data curation and synthetic data generation.
 - [Stanford: Your domain corpus is too small to train on as-is](posts/2026-12-29-domain-corpus-too-small/post.md) — 2026-12-29
 - [CMU: Drawing every span by hand is too expensive](posts/2026-12-29-drawing-every-span/post.md) — 2026-12-29
 - [NVIDIA: Math web pages are full of useful proofs and useless chrome](posts/2026-12-29-math-pages-proofs-and-chrome/post.md) — 2026-12-29
+- [Virginia: A math word problem is not classroom data until it matches the standard](posts/2026-12-29-math-problem-matches-the-standard/post.md) — 2026-12-29
